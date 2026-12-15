@@ -1,6 +1,6 @@
 ! Title: Sieve
 ! Expires: 1 days
-! Updated: Mon Dec 14 20:05:50 UTC 2026
+! Updated: Tue Dec 15 23:53:52 UTC 2026
 !
 ! --- src/github.txt ---
 github.com##button:has(svg[class*="octicon-agent"])
@@ -3821,8 +3821,6 @@ indianexpress.com##+js(ra, class|style, div.paywall, stay)
 indianexpress.com##+js(ra, class, p.first_intro_para, stay)
 indianexpress.com##div.ev-premium-paywall
 ||liveapp.inews.co.uk/*/content.html$inline-script
-inkl.com##+js(ra, class, div.paywall, stay)
-inkl.com##div.gradient-container
 investors.com##+js(cookie-remover, __tbc)
 irishexaminer.com/##+js(cookie-remover, blaize_session)
 japantimes.co.jp##+js(cookie-remover, xbc)

@@ -1,6 +1,6 @@
 ! Title: Sieve
 ! Expires: 1 days
-! Updated: Tue Dec 15 23:53:52 UTC 2026
+! Updated: Wed Dec 16 14:56:30 UTC 2026
 !
 ! --- src/github.txt ---
 github.com##button:has(svg[class*="octicon-agent"])
@@ -3814,6 +3814,8 @@ ilfoglio.it##+js(ra, class, div.paywall-wrapper__story-content, stay)
 ilfoglio.it##div.paywall
 ilsole24ore.com##+js(ra, style, body[style], stay)
 ilsole24ore.com##div.s24_adb
+inc.com##+js(ra, class, div.paywall, stay)
+inc.com##+js(rc, h-[600px], div.article-container--locked, stay)
 ||inc42.com/wp-admin/admin-ajax.php|$xmlhttprequest,~third-party
 /\.independent\.co\.uk\/.+\.html\?rel=plus/$inline-script,domain=independent.co.uk
 /\.the-independent\.com\/.+\.html\?rel=plus/$inline-script,domain=the-independent.com

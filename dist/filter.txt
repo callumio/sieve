@@ -1,6 +1,6 @@
 ! Title: Sieve
 ! Expires: 1 days
-! Updated: Tue Dec 22 10:52:16 UTC 2026
+! Updated: Wed Dec 23 10:59:31 UTC 2026
 !
 ! --- src/github.txt ---
 github.com##button:has(svg[class*="octicon-agent"])
@@ -3638,9 +3638,9 @@ mail.google.com,drive.google.com,docs.google.com##div[role="tooltip"]:has-text(T
 ||olytics.omeda.com^$third-party
 ||onecount.net^$third-party
 ||js.pelcro.com^$script,third-party
-/xbuilder/experience/execute$xmlhttprequest,domain=~automobilwoche.de|~frontline.thehindu.com|~thedispatch.com
+/xbuilder/experience/execute$xmlhttprequest,domain=~frontline.thehindu.com|~thedispatch.com
 @@||piano.io^$domain=japantimes.co.jp
-@@||tinypass.com^$script,domain=ajc.com|thelogic.co
+@@||tinypass.com^$script,domain=thelogic.co
 ||api.pico.tools/client/query/*$xmlhttprequest,~third-party
 ||api.pico.tools/popup/null/*$xmlhttprequest,~third-party
 gadget.pico.tools##+js(json-prune, locked)
@@ -3668,10 +3668,6 @@ abqjournal.com##+js(rc, lab-paywall-locked, div.lab-paywall-locked, stay)
 ||abril.com.br/*/abril-paywall/$script,~third-party
 adweek.com##+js(cookie-remover, blaize_session)
 ||adweek.com/wp-content/plugins/adw-zephr/$script,~third-party
-ajc.com##+js(ra, class, div.story-paygate_placeholder, stay)
-ajc.com##div.video-blocker
-ajc.com##+js(set, window.Fusion.globalContent._id, 0)
-ajc.com##+js(set, window.Fusion.globalContent.content_restrictions.content_code, 0)
 alternatives-economiques.fr##+js(ra, class, div.paywall-fallback, stay)
 alternatives-economiques.fr##div#paywall-fallback-message
 ambito.com##+js(cookie-remover, TDNotesRead)
@@ -3690,8 +3686,6 @@ asia.nikkei.com##div.tp-modal,div.tp-backdrop
 asia.nikkei.com##+js(rc, tp-modal-open, body.tp-modal-open, stay)
 magazine.atavist.com##+js(set-local-storage-item, /^/, $remove$)
 ||tonos.gjirafa.tech/init/access$xmlhttprequest,domain=atlantico.fr
-automobilwoche.de##+js(set, window.Fusion.globalContent._id, 0)
-automobilwoche.de##+js(set, window.Fusion.globalContent.content_restrictions, {})
 bhaskar.com##div.paywallBlockedContent~div:remove()
 bhaskar.com##article div:empty
 bhaskar.com##+js(ra, class, div.paywallBlockedContent, stay)
@@ -4353,7 +4347,6 @@ skepticalinquirer.org##+js(rc, google-bot, div.google-bot, stay)
 solarserver.de##+js(ra, style, div.paywall, stay)
 solarserver.de##+js(ra, class, div.paywall-blurred, stay)
 solarserver.de##div.paywall-box
-/\.solicitorsjournal\.com\/_next\/static\/chunks\/\d.+\.js/$script,domain=solicitorsjournal.com,~third-party
 ||southernstar.ie/js/tollbridge.js$script,~third-party
 spectator.org##+js(cookie-remover, /pw$/)
 speakup.it##div.paywall-container

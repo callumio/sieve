@@ -1,6 +1,6 @@
 ! Title: Sieve
 ! Expires: 1 days
-! Updated: Mon Dec 28 12:34:38 UTC 2026
+! Updated: Tue Dec 29 11:46:13 UTC 2026
 !
 ! --- src/github.txt ---
 github.com##button:has(svg[class*="octicon-agent"])
@@ -4253,7 +4253,8 @@ gocomics.com##html:style(overflow: auto !important;)
 ||golf.com/wp-content/themes/golf/compiled/js/wsumApp.js$script,~third-party
 gothamist.com##+js(rc, leadin, div.leadin, stay)
 gothamist.com##div.wall-wrapper
-hartfordbusiness.com##+js(ra, style, div.expandable-paywall-premium-content[style], stay)
+hartfordbusiness.com##+js(ra, style, div.emx-paywalled-content[style], stay)
+hartfordbusiness.com##+js(ra, class, div.emx-paywall-teaser, stay)
 hartfordbusiness.com##div.paywall-container
 hcn.org##+js(ra, content, meta[name="UID"], stay)
 heatmap.news##+js(ra, style, div.body-description, stay)

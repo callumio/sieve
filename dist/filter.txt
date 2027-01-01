@@ -1,6 +1,6 @@
 ! Title: Sieve
 ! Expires: 1 days
-! Updated: Thu Dec 31 11:41:07 UTC 2026
+! Updated: Fri Jan  1 11:54:49 UTC 2027
 !
 ! --- src/github.txt ---
 github.com##button:has(svg[class*="octicon-agent"])

@@ -1,6 +1,6 @@
 ! Title: Sieve
 ! Expires: 1 days
-! Updated: Fri Jan  1 11:54:49 UTC 2027
+! Updated: Sat Jan  2 10:55:30 UTC 2027
 !
 ! --- src/github.txt ---
 github.com##button:has(svg[class*="octicon-agent"])
@@ -3685,7 +3685,7 @@ artnet.com##div[id^="issuem-leaky-paywall-"]
 asia.nikkei.com##div.tp-modal,div.tp-backdrop
 asia.nikkei.com##+js(rc, tp-modal-open, body.tp-modal-open, stay)
 magazine.atavist.com##+js(set-local-storage-item, /^/, $remove$)
-||tonos.gjirafa.tech/init/access$xmlhttprequest,domain=atlantico.fr
+||tonos.gjirafa.tech^$xmlhttprequest,domain=atlantico.fr
 bhaskar.com##div.paywallBlockedContent~div:remove()
 bhaskar.com##article div:empty
 bhaskar.com##+js(ra, class, div.paywallBlockedContent, stay)
@@ -3862,6 +3862,10 @@ loebclassics.com##+js(cookie-remover, hupLclFreeReadsCookie)
 loeildelaphotographie.com##+js(ra, class, .paywall, stay)
 loeildelaphotographie.com##.premium-pic-box,.membership-promo-container,.login_form_litle
 loeildelaphotographie.com##+js(ra, style, img[style*="blur"], stay)
+||indianexpress.com/*/metering.min.js$script,domain=loksatta.com
+loksatta.com##+js(ra, id|class|style, div#pcl-rest-content, stay)
+loksatta.com##+js(ra, amp-access-hide, [amp-access][amp-access-hide], stay)
+loksatta.com##div[id^="registerbox"]
 lrb.co.uk##+js(set-local-storage-item, /^lrb_/, $remove$)
 marketwatch.com##+js(cookie-remover, cX_P)
 ||adobedtm.com/*/launch-*.js$script,domain=medscape.com
@@ -3900,7 +3904,6 @@ nzz.ch##+js(ra, class, div.barrier, stay)
 ||tms.danzz.ch/scripts/t.min.js$script,domain=nzz.ch|themarket.ch
 ||observador.pt/wp-content/*/paywall-compact-new.min.js$script,~third-party
 /\.ogj\.com\/.+\/\d{8,}\//$inline-script,domain=ogj.com
-||oko.press/_next/static/chunks/pages/%5Bslug*.js$script,~third-party
 paloaltoonline.com##+js(cookie-remover, /^/)
 parismatch.com##+js(ra, class, div[data-poool-prelocked], stay)
 parismatch.com##div#dead-poool
@@ -4294,10 +4297,6 @@ legalbites.in##+js(ra, class, div.hide.paywall-content, stay)
 legalbites.in##div#subscription_paid_message,div.restricted_message > div.story
 lepetitjournal.net##.message-restricted-woocommerce
 lepetitjournal.net##+js(rc, excerpt, div.excerpt, stay)
-||indianexpress.com/*/metering.min.js$script,domain=loksatta.com
-loksatta.com##+js(ra, class|style, div.paywall, stay)
-loksatta.com##+js(ra, amp-access-hide, [amp-access][amp-access-hide], stay)
-loksatta.com##div[id^="registerbox"]
 lydogbillede.dk,lydogbilde.no##+js(rc, thecontent, div.thecontent, stay)
 lydogbillede.dk,lydogbilde.no##+js(ra, style, div#MoreLink_content-container[style], stay)
 lydogbillede.dk,lydogbilde.no##div.paywallbox,div#MoreLink_fade-out-div
